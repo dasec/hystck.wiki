@@ -67,8 +67,7 @@ Lastly, hystck needs to be installed. Navigate into the folder and then run:
 
     $ python setup.py install --user
 
-Installation Host -- manual
-####################################
+## Installation Host -- manual
 
 In case there are any issues with the partially automatic installation, you are using a different Ubuntu distribution
 or simply want to adapt the installation process to a different OS, this section will guide you through the entire
