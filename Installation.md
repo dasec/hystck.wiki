@@ -51,11 +51,10 @@ Setup the virtual machine and install Windows like you normally would (or use ou
 **win10install.sh** in **install_tools**). After that
 follow the simple steps in the list below.
 
-#. Download hystck source code inside VM
-#. Download additional MSI installers for C++ and Python
-#. extract hystck source code to a folder on the Desktop of your virtual machine
-#. open the folder *hystck/install*
-#. start install.bat
+1. Download hystck source code inside VM
+2. extract hystck source code to a folder on the Desktop of your virtual machine
+3. open the folder *hystck/install*
+4. start install.bat
 
 In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Guest-Installation).
 
@@ -65,10 +64,10 @@ Setup the virtual machine and install Ubuntu like you normally would (or use our
 **ubuntu19.10.sh** in **install_tools**). After that
 follow the simple steps in the list below.
 
-#. Download hystck source code inside VM
-#. extract hystck source code to a folder on the Desktop of your virtual machine
-#. open the folder *hystck/install*
-#. start linux_installation.sh
+1. Download hystck source code inside VM
+2. extract hystck source code to a folder on the Desktop of your virtual machine
+3. open the folder *hystck/install*
+4. start linux_installation.sh
 
 In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Guest-Installation).
 
