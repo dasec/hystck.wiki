@@ -27,7 +27,7 @@ It is recommended to install the service VM before you install the guest compone
 ## Configuration of installation paths and values
 
 In case you want to use the automated installation scripts for either the host or the guest machines, it is recommended
-to read the [config file page](https://github.com/dasec/hystck/wiki/Installation) and make adjustments if necessary before proceeding with the installation.
+to read the [config file page](https://github.com/dasec/hystck/wiki/Installation-Config-File) and make adjustments if necessary before proceeding with the installation.
 
 
 ## Installation Host
@@ -37,16 +37,47 @@ Here we will describe how to install the host part of hystck on a physical machi
 For this **Ubuntu 19.10** is the recommended OS. Other Ubuntu distributions will work as well, but the automatic setup
 script might need some alterations depending on your distribution.
 
-In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Host).
+In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Host-Installation).
 
 ## Installation Guest
+Here we will describe how to install the guest part of hystck on a virtual machine as well as creating said virtual
+machine with everything needed for hystck to operate correctly.
+
+An in-depth installation manual for both Windows and Ubuntu can be found [here](https://github.com/dasec/hystck/wiki/Guest-Installation).
 
 ### Windows
 
+Setup the virtual machine and install Windows like you normally would (or use our prepared script
+**win10install.sh** in **install_tools**). After that
+follow the simple steps in the list below.
+
+#. Download hystck source code inside VM
+#. Download additional MSI installers for C++ and Python
+#. extract hystck source code to a folder on the Desktop of your virtual machine
+#. open the folder *hystck/install*
+#. start install.bat
+
+In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Guest-Installation).
+
 ### Linux
+
+Setup the virtual machine and install Ubuntu like you normally would (or use our prepared script
+**ubuntu19.10.sh** in **install_tools**). After that
+follow the simple steps in the list below.
+
+#. Download hystck source code inside VM
+#. extract hystck source code to a folder on the Desktop of your virtual machine
+#. open the folder *hystck/install*
+#. start linux_installation.sh
+
+In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Guest-Installation).
 
 ## Service VM
 
+Here we will describe how to install the Service VM containing third party services that enhance hystck's capabilities
+such as a DHCP server as well as services needed for specific scenarios.
+
+Instructions can be found [here](https://github.com/dasec/hystck/wiki/Service-VM).
 
 
 
