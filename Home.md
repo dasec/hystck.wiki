@@ -15,5 +15,8 @@ Additionally, we will show how to use hystck, what it can already do and how you
 Contents
 ========
 
-TODO INSTALLATION LINK
-TODO ARCHITECTURE + FEATURES LINK
+[Installation](https://github.com/dasec/hystck/wiki/Installation)
+
+[Architecture](https://github.com/dasec/hystck/wiki/Architecture)
+
+TODO links to subchapters
