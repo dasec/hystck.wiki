@@ -26,9 +26,26 @@ It is recommended to install the service VM before you install the guest compone
 
 ## Configuration of installation paths and values
 
+In case you want to use the automated installation scripts for either the host or the guest machines, it is recommended
+to read the [config file page](https://github.com/dasec/hystck/wiki/Installation) and make adjustments if necessary before proceeding with the installation.
 
 
+## Installation Host
 
+Here we will describe how to install the host part of hystck on a physical machine.
+
+For this **Ubuntu 19.10** is the recommended OS. Other Ubuntu distributions will work as well, but the automatic setup
+script might need some alterations depending on your distribution.
+
+In-depth instructions can be found [here](https://github.com/dasec/hystck/wiki/Host).
+
+## Installation Guest
+
+### Windows
+
+### Linux
+
+## Service VM
 
 
 
