@@ -7,4 +7,4 @@ clarify the different parts of the framework and their interaction to make the i
 
 First it is important to understand that hystck consists of two distinct parts. The first being the user simulation
 model that will be run on the physical machine. This part will communicate with an agent inside a virtual machine which
-serves as the second part of hystck. Both of these need to be installed before use, as described in :ref:`installindex`.
+serves as the second part of hystck. Both of these need to be installed before use, as described in [the installation chapter](https://github.com/dasec/hystck/wiki/Installation).
