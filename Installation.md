@@ -17,7 +17,7 @@ It is recommended to install the service VM before you install the guest compone
     3.1 [Guest - Windows](https://github.com/dasec/hystck/wiki/Installation#Windows)
 
     3.2 [Guest - Linux](https://github.com/dasec/hystck/wiki/Installation#Linux)
-4. [Service VM](https://github.com/dasec/hystck/wiki/Installation#
+4. [Service VM](https://github.com/dasec/hystck/wiki/Installation#Service-VM)
 
 
 
