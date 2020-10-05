@@ -1,0 +1,10 @@
+# Installation of hystck
+
+Hystck is a framework that consists of two distinct parts as we described in
+:ref:`Architecture of hystck <architecture_index>`. For that reason
+it is mandatory to install hystck on both, the host and the guest system. In the next sections we will show how that
+installation can be done.
+
+Once you have finished the installation process, visit :ref:`firstrun` for some help on getting started with hystck.
+
+It is recommended to install the service VM before you install the guest components.
