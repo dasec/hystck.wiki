@@ -201,8 +201,6 @@ After hystck has been downloaded and your traffic generating application have be
 for the guest installation. You will be asked to enter your password as root privileges are required for parts of the installation. Do not execute the entire script
 as root (with sudo).
 
-.. code-block:: console
-
     $ ./linux_installation.sh
     Please choose if this installation is host (h) or guest (g) side installation:
     Selection: g
@@ -213,8 +211,6 @@ This will install Python and then run the **pre_setup.py** with the **vm** param
 necessary python modules. You can also start this script by hand if you choose to do so, although it would
 require a manual installation of Python beforehand.
 
-.. code-block:: console
-
     $ sudo python pre_setup.py vm
 
 This script also creates the **~/.config/autostart** folder and places the script **agent.desktop** inside. This script
@@ -224,16 +220,13 @@ between guest and host.
 After installing all necessary Python modules, you just have to install hystck to complete the installation process. To do
 so, navigate into the main directory you copied to your desktop and run the following:
 
-.. code-block:: console
-
     $ python setup.py install --user
 
 
-Ubuntu installation - manual
-###############################
+### Ubuntu installation - manual
 
 First and foremost, hystck has to be downloaded and moved or copied to your desktop.
-It can be found `here <https://github.com/dasec/hystck>`_.
+It can be found [here](https://github.com/dasec/hystck).
 
 Next, you will want to install all applications used to generate traffic. Both Firefox and Thunderbird are the default
 mail and browsing applications used by hystck.
@@ -241,23 +234,14 @@ mail and browsing applications used by hystck.
 After hystck has been downloaded and your traffic generating application have been installed, you need to install a few
 packages and Python modules. First, install the Python and Python-Pip packages.
 
-.. code-block:: console
-
     $ sudo apt install python
     $ sudo apt install python-pip
 
 Make sure the default Python version is a variation of 2.7
 
-.. code-block:: console
-
     $ python -V
 
-If this command returns a Python version higher than 2.7, refer to :ref:`hostinstall` for a guide on how to
-change the default Python version.
-
 Next, you will need to install the required Python modules. Simply use the **pip install -U** commands listed below.
-
-.. code-block:: console
 
     $ pip install -U pywinauto==0.6.0
     $ pip install -U pywin32
@@ -274,15 +258,11 @@ Next, you will need to install the required Python modules. Simply use the **pip
 
 It is possible, that **netifaces** will require you to install **python-dev**:
 
-.. code-block:: console
-
     $ sudo apt install python-dev
     $ pip install -U netiface
 
 Additionally, Linux requires an additional package called **LDTP** as well as an enabled accessibility feature in Gnome
 to control and manage window actions:
-
-.. code-block:: console
 
     $ wget http://download.freedesktop.org/ldtp/3.x/3.5.x/ldtp-3.5.0.tar.gz
     $ pip install –user ldtp-3.5.0.tar.gz
@@ -293,15 +273,11 @@ Once you have installed all necessary modules, you need to make sure that **gues
 **guest_tools** gets executed automatically when the template or one of its future clones boots. To accomplish this,
 make sure the directory **~/.config/autostart** exists - you might have to create **autostart** manually.
 
-.. code-block:: console
-
     $ cd ~/.config
     $ mkdir autostart
 
 Use an editor of your choice to create a file in this directory and name it **agent.desktop** (you can choose a
 different name), copy and then paste the following text in it:
-
-.. code-block:: console
 
     [Desktop Entry]
     Type=Application
@@ -315,17 +291,12 @@ different name), copy and then paste the following text in it:
 The last step of your presetup will be to install hystck. Navigate into the main directory you copied to your desktop
 and run:
 
-.. code-block:: console
-
     $ python setup.py install --user
 
 
-Connecting the guest machines to the NFS server
-..................................................
+### Connecting the guest machines to the NFS server
 
 On the Ubuntu guest, start by running the following 3 commands:
-
-.. code-block:: console
 
     $ sudo apt update
     $ sudo apt install nfs-common
@@ -335,8 +306,6 @@ This will install NFS and create a folder that will be used to mount the NFS ser
 
 Next, edit your **/etc/fstab** file to include the following line:
 
-.. code-block:: console
-
     [ip_address]:/var/nfsroot /mnt/remotenfs nfs rw,async,hard,intr,noexec 0 0
 
 The ip address can be gathered from the service VM by running **ip addr** in a service VM shell. **var/nfsroot** and **mnt/remotenfs** need to be adapted
@@ -344,10 +313,7 @@ to your choice of remote and local folder locations and names.
 
 Finally, mount the filesystem:
 
-.. code-block:: console
-
     $ sudo mount /mnt/remotenfs
-
 
 On Windows 10, your installation will run differently. We recommend installing the service VM before installing the Windows guest component.
 
@@ -361,29 +327,18 @@ and **AnonymousGid** and assign the UID and GID values shared by the NFS system.
 Lastly, mount the filesystem by adjusting **mountnfs.bat** with the correct IP address and folder location. If you have already installed the service VM
 or do not mind running **install.bat** a second time, the **mountfs.bat** will be added to the Task Scheduler, mounting the filesystem at launch automatically.
 
-
-
-
-
-
 This method can also be used to connect the NFS server to your host machine.
 
 
 
-######################################################
-Creating backups or manual clones for guest templates
-######################################################
+## Creating backups or manual clones for guest templates
 
 Hystck creates and disposes of clones of the prepared templates automatically, but you might want to create
 a backup of your templates manually. To do so, simply start **virt-manager**, right-click on the template and select **clone**.
 
 While the method above works for both Windows and Ubuntu, you can create a Ubuntu backup without a graphical interface:
 
-.. code-block:: console
-
     $ qemu-img create -f qcow2 -b /media/KVM-Images/ubuntu_template.qcow2 /media/KVM-Images/l-guest01.qcow2
-
-.. code-block:: console
 
     $ virt-clone --connect qemu:///system \
     --preserve-data `#Do not clone disk image`\
