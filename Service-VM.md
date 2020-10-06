@@ -1,6 +1,6 @@
 # Installation of Service VM
 
-**NOTE**: We recommend you use the Service VM prepared and provided by us found [here](https://hessenbox.tu-darmstadt.de/getlink/fiVMPTSEjfKCTjHfLpVYpRLF/).
+**NOTE**: We recommend you use the Service VM prepared and provided by us found [here](https://hessenbox.tu-darmstadt.de/dl/fiVMPTSEjfKCTjHfLpVYpRLF/.zip).
 
 The recommended OS for setting up the service VM is a minimal install of debian 10. Since the service VM will ideally be running constantly,
 using only the most necessary of resources is preferred. Since this VM will most likely have no graphical interface, you will need to access it
