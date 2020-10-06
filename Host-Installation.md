@@ -22,7 +22,7 @@ A new user can be added with the following command:
 If you want to install hystck on a new user, please create that user **before** running any part of the installation process.
 Additionally, it is imperative to give the new user root permissions as the installation script has to be called with sudo.
 
-   $ sudo usermod -a -G sudo hystck
+    $ sudo usermod -a -G sudo hystck
 
 In these two examples replace **hystck** with a username of your choice. Make sure it matches the username in **config.json**.
 You will also need to make several other adjustments, most importantly allowing you new user to access GUI functionalities.
